@@ -1,0 +1,13 @@
+{
+  "name": "editorial-projects-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev"
+  },
+  "dependencies": {
+    "nuxt": "^4.5.2",
+    "@nowara/editorial-content": "0.1.1"
+  }
+}

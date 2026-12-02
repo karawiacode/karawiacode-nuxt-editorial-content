@@ -1,0 +1,25 @@
+{
+  "name": "@nowara/editorial-content",
+  "version": "0.1.1",
+  "type": "module",
+  "main": "./nuxt.config.ts",
+  "exports": {
+    ".": "./nuxt.config.ts",
+    "./cache": "./lib/cache.js",
+    "./section": "./lib/section.js",
+    "./events": "./lib/events.js",
+    "./practices": "./lib/practices.js"
+  },
+  "files": [
+    "nuxt.config.ts",
+    "app",
+    "lib",
+    "server"
+  ],
+  "peerDependencies": {
+    "nuxt": "^4.0.0"
+  },
+  "dependencies": {
+    "lru-cache": "^11.5.2"
+  }
+}
